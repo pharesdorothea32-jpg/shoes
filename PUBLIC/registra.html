@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register — ShoeHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#0b62ff;--orange:#ff7a00;--bg:#f7fbff;--white:#fff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Poppins,Arial,sans-serif;background:var(--bg);margin:0;color:#08263a;display:flex;min-height:100vh;align-items:center;justify-content:center}
+    .card{background:var(--white);width:100%;max-width:520px;border-radius:14px;padding:28px;box-shadow:0 20px 50px rgba(8,22,48,.08)}
+    .brand{font-size:1.5rem;font-weight:700;background:linear-gradient(90deg,var(--blue),var(--orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+    h1{font-size:1.4rem;margin:0 0 6px}
+    p.lead{margin:0 0 16px;color:var(--muted)}
+    label{display:block;font-weight:600;margin-bottom:6px}
+    input[type="text"],input[type="email"],input[type="password"]{width:100%;padding:12px 14px;border:1px solid #e6eefb;border-radius:8px;margin-bottom:12px}
+    .actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--blue),var(--orange));color:var(--white)}
+    .btn-ghost{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+    .small{font-size:.9rem;color:var(--muted)}
+    .links{margin-top:12px;text-align:center}
+    .links a{color:var(--blue);text-decoration:none;font-weight:600}
+    .error{color:#b91c1c;font-size:.95rem;margin:8px 0;display:none}
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <div class="brand">👟 ShoeHub</div>
+    <h1>Create your account</h1>
+    <p class="lead">Register to place orders, track shipments and get exclusive offers.</p>
+
+    <form id="regForm" novalidate>
+      <div>
+        <label for="fullname">Full name</label>
+        <input id="fullname" name="fullname" type="text" placeholder="Your full name" required>
+      </div>
+
+      <div>
+        <label for="regEmail">Email address</label>
+        <input id="regEmail" name="regEmail" type="email" placeholder="you@domain.com" required>
+      </div>
+
+      <div>
+        <label for="regPassword">Password</label>
+        <input id="regPassword" name="regPassword" type="password" placeholder="Create a password" required>
+      </div>
+
+      <div>
+        <label for="regPassword2">Confirm Password</label>
+        <input id="regPassword2" name="regPassword2" type="password" placeholder="Repeat password" required>
+      </div>
+
+      <div class="error" id="regError"></div>
+
+      <div class="actions" style="margin-top:8px">
+        <button type="button" class="btn btn-ghost" id="backToHome">Back</button>
+        <button type="submit" class="btn btn-primary" id="registerBtn">Create Account</button>
+      </div>
+
+      <div class="links">
+        <p class="small">Already registered? <a href="login.html">Login</a></p>
+      </div>
+    </form>
+  </div>
+
+  <script src="registra.js"></script>
+</body>
+</html>
